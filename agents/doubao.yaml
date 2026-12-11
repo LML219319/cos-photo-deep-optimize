@@ -1,0 +1,7 @@
+interface:
+  display_name: "COS图深度优化"
+  short_description: "cos真人照片图生图深度优化，9:16竖版换动作换配色换背景"
+  default_prompt: "使用 $cos-photo-deep-optimize 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
